@@ -1,0 +1,10 @@
+Alicia Alvarez:: 7 5 9 8 4 7
+Berto Benitez:: 8 5 4
+Carlos Carrillo:: 5 9 6 8 5 9
+Diego Dominguez:: 3 2 3 5 4
+Elisa Esteban:: 3 6 9 5 6 5
+Francisco Fernandez:: 6 5 4 9 8
+Guillermo Giron:: 6 5 4 9 8
+Helena Hernandez:: 9 8 7 5
+Isabel Irigaray:: 9 9 9 8 9 10
+Juan Jarama:: 3 4 5 2 2 2
